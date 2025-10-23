@@ -20,7 +20,7 @@ Culinary Crafts is a React Native (TypeScript) Expo app that allows Chef Christo
 - Small visual animation when a new item is added
 
 ## Video demonstration
-Unlisted YouTube link: `<your-youtube-url>`
+Unlisted YouTube link: `<>`
 
 ## Notes
 This submission is for Formative Part 2. The app uses local state only (no persistent storage) as required.
